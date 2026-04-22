@@ -1,0 +1,21 @@
+name: ModuleSelectorsSwift63
+options:
+  bundleIdPrefix: com.bleepingswift
+  deploymentTarget:
+    iOS: "26.0"
+  xcodeVersion: "26.2"
+  generateEmptyDirectories: true
+settings:
+  SWIFT_VERSION: "6.0"
+  SWIFT_STRICT_CONCURRENCY: complete
+targets:
+  ModuleSelectorsSwift63:
+    type: framework
+    platform: iOS
+    sources:
+      - path: ModuleSelectorsSwift63/Sources
+        excludes:
+          - "**/.DS_Store"
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.bleepingswift.moduleselectorsswift63
+      GENERATE_INFOPLIST_FILE: true
